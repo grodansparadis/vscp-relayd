@@ -1,5 +1,7 @@
 # relayd - VSCP Level I/CANAL relay
 
+**Documentation:** <https://docs.vscp.org/>
+
 This software connects a Level I /CANAL driver and a VSCP daemon using the VSCP Link protocol.
 
 relayd [options] -d"driver-path" -c"configstr" -f"flags"
